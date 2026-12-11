@@ -46,3 +46,4 @@ stack.isEmpty();        // check empty
 | # | Problem | Difficulty | Pattern | Solution |
 |---|---------|------------|---------|----------|
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Simulation with stack | [Notes](./baseball-game/README.md) · [Code](./baseball-game/Solution.java) |
+| 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | Collision simulation with stack | [Notes](./asteroid-collision/README.md) · [Code](./asteroid-collision/Solution.java) |
